@@ -1,0 +1,27 @@
+@layer primitiv.theme {
+  :root,
+  [data-theme="light"] {
+    --primitiv-color-brand-50: #fff3ed;
+    --primitiv-color-brand-100: #ffd7c8;
+    --primitiv-color-brand-200: #ffb296;
+    --primitiv-color-brand-300: #f89573;
+    --primitiv-color-brand-400: #e2724c;
+    --primitiv-color-brand-500: #c1440e;
+    --primitiv-color-brand-600: #972e00;
+    --primitiv-color-brand-700: #660a00;
+    --primitiv-color-brand-800: #400000;
+    --primitiv-color-brand-900: #250000;
+  }
+  [data-theme="dark"] {
+    --primitiv-color-brand-50: #201512;
+    --primitiv-color-brand-100: #38170b;
+    --primitiv-color-brand-200: #571200;
+    --primitiv-color-brand-300: #751c00;
+    --primitiv-color-brand-400: #9a3000;
+    --primitiv-color-brand-500: #c1440e;
+    --primitiv-color-brand-600: #de6f49;
+    --primitiv-color-brand-700: #fb9775;
+    --primitiv-color-brand-800: #ffbda1;
+    --primitiv-color-brand-900: #ffdac3;
+  }
+}
