@@ -1,0 +1,46 @@
+/* Shared typography helpers for the pages built on Primitiv tokens.
+   Scoped classes rather than bare-element rules, since the project
+   deliberately did not pull in Primitiv's global element reset
+   (see NOTES.md) — legacy.css already owns bare h1-h6/p/a. */
+
+.nf-eyebrow {
+  margin: 0;
+  font-family: var(--primitiv-font-family-text);
+  font-size: var(--primitiv-body-sm-font-size);
+  font-weight: var(--primitiv-font-weight-semibold);
+  line-height: var(--primitiv-body-sm-line-height);
+  letter-spacing: var(--primitiv-letter-spacing-wide);
+  text-transform: uppercase;
+  color: var(--primitiv-color-brand-600);
+}
+
+.nf-lead {
+  margin: 0;
+  font-family: var(--primitiv-font-family-text);
+  font-size: var(--primitiv-body-lg-font-size);
+  font-weight: var(--primitiv-body-lg-font-weight);
+  line-height: var(--primitiv-body-lg-line-height);
+  color: var(--primitiv-content-secondary);
+}
+
+.nf-body {
+  margin: 0;
+  font-family: var(--primitiv-font-family-text);
+  font-size: var(--primitiv-body-md-font-size);
+  font-weight: var(--primitiv-body-md-font-weight);
+  line-height: var(--primitiv-body-md-line-height);
+  color: var(--primitiv-content-primary);
+}
+
+.nf-body--muted {
+  color: var(--primitiv-content-secondary);
+}
+
+.nf-label {
+  margin: 0;
+  font-family: var(--primitiv-font-family-text);
+  font-size: var(--primitiv-label-sm-font-size);
+  font-weight: var(--primitiv-label-sm-font-weight);
+  line-height: var(--primitiv-label-sm-line-height);
+  color: var(--primitiv-content-primary);
+}
